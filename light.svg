@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-label="Anand, product designer who codes, Bengaluru. Most designers stop at the mockup. I build mine.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:14px;fill:#1c1c1f}
+.h{font-size:32px;font-weight:600}.m{fill:#74747c}.w{fill:#fff;font-size:12px;font-weight:600}
+.d{stroke-dasharray:6 5;animation:d 1.2s linear infinite}
+.k{animation:k 6s ease-in-out infinite}.c{animation:c 6s ease-in-out infinite}
+@keyframes d{to{stroke-dashoffset:-11}}
+@keyframes k{0%,46%,56%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@keyframes c{0%,100%{transform:translate(150px,62px)}40%,60%{transform:translate(0,0)}}
+@media (prefers-reduced-motion:reduce){.d,.k,.c{animation:none}}
+</style>
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#dcdce1"/></pattern><clipPath id="r"><rect x="1" y="1" width="898" height="428" rx="16"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="900" height="430" fill="#ffffff"/><rect width="560" height="430" fill="#f6f6f7"/><rect width="560" height="430" fill="url(#g)"/></g>
+<path d="M560 1V429" stroke="#e4e4e8"/>
+<text x="56" y="104" style="fill:#0d8bff;font-size:13px">anand / hero</text>
+<rect x="56" y="114" width="448" height="196" fill="#ffffff" stroke="#0d8bff" stroke-width="1.5"/>
+<rect x="52" y="110" width="8" height="8" fill="#fff" stroke="#0d8bff" stroke-width="1.5"/>
+<rect x="52" y="306" width="8" height="8" fill="#fff" stroke="#0d8bff" stroke-width="1.5"/>
+<rect x="500" y="110" width="8" height="8" fill="#fff" stroke="#0d8bff" stroke-width="1.5"/>
+<rect x="500" y="306" width="8" height="8" fill="#fff" stroke="#0d8bff" stroke-width="1.5"/>
+<rect x="236" y="320" width="88" height="22" rx="4" fill="#0d8bff"/><text class="w" x="280" y="335" text-anchor="middle">Fill x Ship</text>
+<text class="h m" x="84" y="170" textLength="258" lengthAdjust="spacingAndGlyphs">Most designers</text>
+<text class="h m" x="84" y="220" textLength="158" lengthAdjust="spacingAndGlyphs">stop at the</text>
+<rect class="d" x="254" y="188" width="140" height="44" rx="9" fill="none" stroke="#74747c" stroke-width="1.75"/>
+<text class="h m" x="268" y="220" textLength="112" lengthAdjust="spacingAndGlyphs">mockup</text>
+<text class="h" x="84" y="276" textLength="96" lengthAdjust="spacingAndGlyphs">I build</text>
+<rect x="192" y="248" width="100" height="44" rx="9" fill="#000000"/>
+<g class="k"><rect x="192" y="244" width="100" height="44" rx="9" fill="#2b2b30"/><text class="h" x="206" y="276" style="fill:#ffffff" textLength="72" lengthAdjust="spacingAndGlyphs">mine</text></g>
+<g class="c"><path d="M276 276l5 20 5-8 9-3z" fill="#0d8bff" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/><rect x="294" y="294" width="54" height="22" rx="11" fill="#0d8bff"/><text class="w" x="321" y="309" text-anchor="middle">Anand</text></g>
+<text x="584" y="42" style="font-size:18px;font-weight:600">Anand</text>
+<circle cx="782" cy="36" r="4" fill="#1a7f4b"/><text x="876" y="41" text-anchor="end" style="fill:#1a7f4b;font-size:13px">Open to work</text>
+<path d="M560 64H899" stroke="#e4e4e8"/>
+<text class="m" x="584" y="94">Role</text><text x="690" y="94">Product designer who codes</text>
+<text class="m" x="584" y="126">Location</text><text x="690" y="126">Bengaluru, India</text>
+<text class="m" x="584" y="158">Before this</text><text x="690" y="158">Mechanical engineering</text>
+<path d="M560 182H899" stroke="#e4e4e8"/>
+<text class="m" x="584" y="212">Design</text><text x="690" y="212">Figma</text>
+<text class="m" x="584" y="244">Code</text><text x="690" y="244">React, Next.js, TypeScript</text>
+<text class="m" x="584" y="276">Motion</text><text x="690" y="276">Framer Motion, GSAP</text>
+<path d="M560 300H899" stroke="#e4e4e8"/>
+<text class="m" x="584" y="330">Spacing</text><text x="690" y="330">8, 16, 24. Never 13.</text>
+<text class="m" x="584" y="362">Ego</text><text x="690" y="362">Hug contents</text>
+<text class="m" x="584" y="394">Fuss over 2px</text><text x="690" y="394">Fill container</text>
+<rect x="1" y="1" width="898" height="428" rx="16" fill="none" stroke="#e4e4e8" stroke-width="2"/></svg>
